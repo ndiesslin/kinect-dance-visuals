@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# libfreenect2 build artifacts
+third_party/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MediaPipe model files (downloaded during setup)
+shared/models/*.task
+
+# Recordings and screenshots
+05-performance-recorder/recordings/
+*.png
+*.jpg
+*.avi
+*.mp4
+
+# Test files
+01-motion-trail-painter/simple_test.py
